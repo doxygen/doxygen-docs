@@ -1,0 +1,17 @@
+<map id="LatexDocVisitor" name="LatexDocVisitor">
+<area shape="rect" id="Node000001" title="Concrete visitor implementation for LaTeX output." alt="" coords="217,217,342,243"/>
+<area shape="rect" id="Node000002" href="$d0/d78/class_doc_visitor.html" title="Helper base class for functionality shared by all visitors." alt="" coords="5,121,95,147"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="73,154,98,174,126,191,171,208,217,218,216,223,170,213,124,196,95,178,70,158"/>
+<area shape="rect" id="Node000003" href="$d3/d30/class_text_stream.html" title="Text streaming class that buffers data." alt="" coords="78,5,174,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="129,44,136,94,145,121,158,145,178,168,203,188,252,215,249,220,200,192,174,172,153,148,140,123,131,95,124,45"/>
+<area shape="rect" id="Node000005" href="$d0/d37/class_latex_code_generator.html" title="Generator for LaTeX code fragments." alt="" coords="201,121,357,147"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="153,37,229,95,263,119,260,123,226,99,149,41"/>
+<area shape="rect" id="Node000004" href="$db/d8e/class_output_code_list.html" title="Class representing a list of different code generators." alt="" coords="553,121,675,147"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="579,155,528,176,471,196,405,212,343,223,342,218,404,207,469,191,526,171,577,150"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="282,161,282,217,277,217,277,161"/>
+<area shape="rect" id="Node000006" href="$db/d44/class_output_code_intf.html" title="Base class for code generators." alt="" coords="199,5,320,31"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="266,44,275,97,280,120,274,121,270,98,261,45"/>
+<area shape="rect" id="Node000007" href="$d0/d00/class_d_string.html" title="A String class for use with Doxygen wrapping std::string and adding some additional functionality off..." alt="" coords="380,5,451,31"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="431,43,435,54,440,76,435,98,409,140,374,174,337,201,305,219,302,215,334,196,371,170,405,137,430,96,434,76,430,55,426,44"/>
+<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="367,26,332,36,315,45,301,56,291,72,285,89,282,121,276,121,280,88,286,69,297,53,312,40,330,31,366,21"/>
+</map>

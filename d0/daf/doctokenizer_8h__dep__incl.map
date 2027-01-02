@@ -1,0 +1,84 @@
+<map id="src/doctokenizer.h" name="src/doctokenizer.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="24,5,162,31"/>
+<area shape="rect" id="Node000002" href="$d0/d2b/docnode_8cpp.html" title=" " alt="" coords="42,225,168,251"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="71,42,45,69,21,103,13,121,9,140,9,158,15,176,27,191,41,204,74,223,71,227,38,209,23,195,11,179,4,159,3,139,8,120,17,101,41,66,67,38"/>
+<area shape="rect" id="Node000003" href="$de/d2b/docnode_8h.html" title=" " alt="" coords="1164,79,1276,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="177,22,1164,84,1163,89,176,27"/>
+<area shape="rect" id="Node000009" href="$d1/d39/doctokenizer_8l.html" title=" " alt="" coords="26,152,160,177"/>
+<area shape="poly" id="edge46_Node000001_Node000009" title=" " alt="" coords="96,45,96,152,90,152,90,45"/>
+<area shape="poly" id="edge6_Node000003_Node000002" title=" " alt="" coords="1150,95,946,95,677,101,540,109,413,120,305,135,225,155,192,170,162,190,118,227,114,223,159,185,189,165,223,149,304,129,413,114,540,103,677,96,946,89,1150,89"/>
+<area shape="rect" id="Node000004" href="$de/dcd/docbookvisitor_8h.html" title=" " alt="" coords="2838,152,2990,177"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1290,92,1885,112,2739,149,2838,155,2838,161,2738,155,1885,118,1289,97"/>
+<area shape="rect" id="Node000007" href="$df/dc9/docparser__p_8h.html" title="Private header shared between docparser.cpp and docnode.cpp." alt="" coords="236,152,372,177"/>
+<area shape="poly" id="edge7_Node000003_Node000007" title=" " alt="" coords="1150,99,822,119,391,155,372,157,371,151,390,149,821,114,1149,94"/>
+<area shape="poly" id="edge10_Node000003_Node000009" title=" " alt="" coords="1150,98,739,115,462,132,180,155,161,157,160,151,179,149,461,127,738,110,1150,92"/>
+<area shape="rect" id="Node000010" href="$d9/d92/dotfilepatcher_8cpp.html" title=" " alt="" coords="3015,152,3176,177"/>
+<area shape="poly" id="edge11_Node000003_Node000010" title=" " alt="" coords="1290,90,1565,93,1986,101,2488,119,2748,132,3003,149,3015,150,3015,156,3002,155,2747,137,2488,124,1986,106,1565,98,1290,95"/>
+<area shape="rect" id="Node000011" href="$d0/d71/htmldocvisitor_8h.html" title=" " alt="" coords="447,152,598,177"/>
+<area shape="poly" id="edge12_Node000003_Node000011" title=" " alt="" coords="1150,101,911,123,609,155,598,156,598,151,609,149,910,118,1150,96"/>
+<area shape="rect" id="Node000015" href="$d5/d71/singlecomment_8cpp.html" title=" " alt="" coords="193,225,366,251"/>
+<area shape="poly" id="edge37_Node000003_Node000015" title=" " alt="" coords="1150,97,987,102,780,113,579,130,497,141,435,155,377,184,301,228,298,223,375,180,433,149,496,136,579,124,779,107,986,97,1150,92"/>
+<area shape="rect" id="Node000016" href="$d8/d99/latexdocvisitor_8h.html" title=" " alt="" coords="1404,152,1558,177"/>
+<area shape="poly" id="edge18_Node000003_Node000016" title=" " alt="" coords="1276,105,1439,149,1438,154,1274,110"/>
+<area shape="rect" id="Node000018" href="$d4/d42/latexgen_8cpp.html" title=" " alt="" coords="1220,225,1350,251"/>
+<area shape="poly" id="edge21_Node000003_Node000018" title=" " alt="" coords="1290,92,1367,96,1451,106,1524,123,1552,135,1571,150,1577,165,1571,179,1544,189,1488,202,1350,228,1349,223,1487,196,1543,184,1567,175,1572,165,1567,154,1549,140,1523,129,1450,112,1367,102,1289,97"/>
+<area shape="rect" id="Node000019" href="$db/d16/layout_8cpp.html" title=" " alt="" coords="622,152,735,177"/>
+<area shape="poly" id="edge22_Node000003_Node000019" title=" " alt="" coords="1150,103,747,155,736,156,735,151,746,149,1150,98"/>
+<area shape="rect" id="Node000020" href="$d6/d6e/mandocvisitor_8h.html" title=" " alt="" coords="1633,152,1782,177"/>
+<area shape="poly" id="edge23_Node000003_Node000020" title=" " alt="" coords="1290,100,1633,150,1632,155,1289,105"/>
+<area shape="rect" id="Node000023" href="$db/d33/msc_8cpp.html" title=" " alt="" coords="934,152,1033,177"/>
+<area shape="poly" id="edge26_Node000003_Node000023" title=" " alt="" coords="1170,110,1023,154,1021,149,1168,105"/>
+<area shape="rect" id="Node000024" href="$de/dd0/perlmodgen_8cpp.html" title=" " alt="" coords="1058,152,1208,177"/>
+<area shape="poly" id="edge27_Node000003_Node000024" title=" " alt="" coords="1197,115,1149,154,1146,150,1194,110"/>
+<area shape="rect" id="Node000025" href="$db/d42/presentdocinclude_8h.html" title=" " alt="" coords="1892,152,2068,177"/>
+<area shape="poly" id="edge28_Node000003_Node000025" title=" " alt="" coords="1290,97,1892,152,1891,158,1289,102"/>
+<area shape="rect" id="Node000028" href="$db/d73/printdocvisitor_8h.html" title=" " alt="" coords="759,152,910,177"/>
+<area shape="poly" id="edge32_Node000003_Node000028" title=" " alt="" coords="1151,108,897,155,896,149,1150,103"/>
+<area shape="rect" id="Node000029" href="$d1/da7/rtfdocvisitor_8h.html" title=" " alt="" coords="2104,152,2239,177"/>
+<area shape="poly" id="edge34_Node000003_Node000029" title=" " alt="" coords="1290,94,1630,114,2080,149,2104,152,2104,157,2079,155,1630,119,1290,99"/>
+<area shape="rect" id="Node000032" href="$d8/df8/sqlite3gen_8cpp.html" title=" " alt="" coords="2756,225,2896,251"/>
+<area shape="poly" id="edge38_Node000003_Node000032" title=" " alt="" coords="1289,90,1559,93,1935,102,2313,119,2471,133,2590,149,2651,165,2711,185,2803,223,2801,228,2709,190,2650,170,2589,155,2470,138,2313,125,1935,107,1559,98,1289,96"/>
+<area shape="rect" id="Node000033" href="$dd/d66/textdocvisitor_8h.html" title=" " alt="" coords="1233,152,1380,177"/>
+<area shape="poly" id="edge39_Node000003_Node000033" title=" " alt="" coords="1246,110,1294,150,1290,154,1242,115"/>
+<area shape="rect" id="Node000035" href="$df/d2b/xmldocvisitor_8h.html" title=" " alt="" coords="2431,152,2576,177"/>
+<area shape="poly" id="edge42_Node000003_Node000035" title=" " alt="" coords="1290,94,2431,157,2431,162,1289,99"/>
+<area shape="rect" id="Node000005" href="$d8/d29/docbookgen_8cpp.html" title=" " alt="" coords="2920,225,3071,251"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="2939,184,2984,223,2981,227,2936,188"/>
+<area shape="rect" id="Node000006" href="$dc/d05/docbookvisitor_8cpp.html" title=" " alt="" coords="3095,225,3262,251"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="2971,178,3136,223,3135,228,2969,183"/>
+<area shape="poly" id="edge8_Node000007_Node000002" title=" " alt="" coords="260,184,138,228,137,223,258,179"/>
+<area shape="rect" id="Node000008" href="$da/d17/docparser_8cpp.html" title=" " alt="" coords="683,225,818,251"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="386,176,683,223,682,229,385,182"/>
+<area shape="poly" id="edge13_Node000011_Node000008" title=" " alt="" coords="573,179,714,223,713,228,571,184"/>
+<area shape="rect" id="Node000012" href="$db/d41/ftvhelp_8cpp.html" title=" " alt="" coords="390,225,508,251"/>
+<area shape="poly" id="edge14_Node000011_Node000012" title=" " alt="" coords="502,189,463,227,459,223,499,185"/>
+<area shape="rect" id="Node000013" href="$da/db0/htmldocvisitor_8cpp.html" title=" " alt="" coords="1562,225,1728,251"/>
+<area shape="poly" id="edge15_Node000011_Node000013" title=" " alt="" coords="612,175,876,193,1082,200,1287,206,1549,223,1563,224,1562,229,1549,228,1287,211,1082,205,876,198,611,180"/>
+<area shape="rect" id="Node000014" href="$d8/d6e/htmlgen_8cpp.html" title=" " alt="" coords="532,225,659,251"/>
+<area shape="poly" id="edge16_Node000011_Node000014" title=" " alt="" coords="546,185,586,223,582,227,542,189"/>
+<area shape="poly" id="edge17_Node000011_Node000015" title=" " alt="" coords="471,184,320,228,318,223,470,179"/>
+<area shape="rect" id="Node000017" href="$d1/d4e/latexdocvisitor_8cpp.html" title=" " alt="" coords="1028,225,1196,251"/>
+<area shape="poly" id="edge19_Node000016_Node000017" title=" " alt="" coords="1409,183,1172,228,1171,223,1408,177"/>
+<area shape="poly" id="edge20_Node000016_Node000018" title=" " alt="" coords="1438,184,1318,228,1316,223,1436,179"/>
+<area shape="rect" id="Node000021" href="$d8/dde/mandocvisitor_8cpp.html" title=" " alt="" coords="1374,225,1538,251"/>
+<area shape="poly" id="edge24_Node000020_Node000021" title=" " alt="" coords="1655,184,1497,228,1496,223,1653,179"/>
+<area shape="rect" id="Node000022" href="$d7/de7/mangen_8cpp.html" title=" " alt="" coords="1752,225,1877,251"/>
+<area shape="poly" id="edge25_Node000020_Node000022" title=" " alt="" coords="1737,183,1798,223,1795,227,1735,187"/>
+<area shape="poly" id="edge29_Node000025_Node000013" title=" " alt="" coords="1913,183,1700,228,1699,223,1912,178"/>
+<area shape="rect" id="Node000026" href="$d6/d0d/presentdocinclude_8cpp.html" title=" " alt="" coords="1902,225,2092,251"/>
+<area shape="poly" id="edge30_Node000025_Node000026" title=" " alt="" coords="1988,190,1997,225,1992,226,1983,191"/>
+<area shape="rect" id="Node000027" href="$dd/db6/xmldocvisitor_8cpp.html" title=" " alt="" coords="2252,225,2412,251"/>
+<area shape="poly" id="edge31_Node000025_Node000027" title=" " alt="" coords="2050,177,2275,223,2274,228,2049,183"/>
+<area shape="poly" id="edge33_Node000028_Node000008" title=" " alt="" coords="812,188,766,227,762,223,809,184"/>
+<area shape="rect" id="Node000030" href="$de/d9a/rtfdocvisitor_8cpp.html" title=" " alt="" coords="2436,225,2587,251"/>
+<area shape="poly" id="edge35_Node000029_Node000030" title=" " alt="" coords="2240,177,2457,223,2456,228,2239,183"/>
+<area shape="rect" id="Node000031" href="$d0/d9c/rtfgen_8cpp.html" title=" " alt="" coords="2116,225,2227,251"/>
+<area shape="poly" id="edge36_Node000029_Node000031" title=" " alt="" coords="2174,191,2174,225,2169,225,2169,191"/>
+<area shape="poly" id="edge40_Node000033_Node000008" title=" " alt="" coords="1220,180,829,228,818,230,817,224,829,223,1219,175"/>
+<area shape="rect" id="Node000034" href="$d3/da6/textdocvisitor_8cpp.html" title=" " alt="" coords="842,225,1003,251"/>
+<area shape="poly" id="edge41_Node000033_Node000034" title=" " alt="" coords="1232,182,985,228,984,223,1231,177"/>
+<area shape="poly" id="edge44_Node000035_Node000027" title=" " alt="" coords="2465,185,2361,228,2359,223,2463,180"/>
+<area shape="poly" id="edge43_Node000035_Node000032" title=" " alt="" coords="2569,178,2775,223,2774,228,2568,183"/>
+<area shape="rect" id="Node000036" href="$d0/dc3/xmlgen_8cpp.html" title=" " alt="" coords="2611,225,2732,251"/>
+<area shape="poly" id="edge45_Node000035_Node000036" title=" " alt="" coords="2544,180,2645,223,2643,228,2542,185"/>
+</map>
